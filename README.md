@@ -1,10 +1,10 @@
 # Hi, I'm Alireza Golestaneh 👋
 
-### HSE & Occupational Health Consultant | AI-Assisted Product Development
+### HSE & Occupational Health Consultant | Applied AI & Digital Product Design
 
 I'm an HSE and Occupational Health specialist interested in applying artificial intelligence and digital technologies to improve workplace safety, occupational health, and organizational processes.
 
-My work brings together practical industry experience, problem-solving, and the design of useful digital products. I’m particularly interested in turning real-world workplace challenges into practical, technology-supported solutions.
+My work connects practical experience in industrial workplaces with product thinking and AI-assisted development. I’m particularly interested in translating real operational challenges into useful, human-centered digital solutions.
 
 ---
 
@@ -14,21 +14,34 @@ My work brings together practical industry experience, problem-solving, and the 
 - Applied Artificial Intelligence
 - Digital Health and Smart Workplace Solutions
 - Occupational Risk Assessment and Prevention
-- AI-Assisted Software and Product Development
+- Human-centered digital product design
 
-## 🚀 Selected Projects
+## 🚀 Selected Digital Projects
 
-### [AVIDplus](https://avidplus.ir)
-**Founder & Product Designer**
+### [AVIDplus](https://avidplus.ir) · [Project overview](https://github.com/alireza-golestaneh/portfolio/blob/main/projects/avidplus.md)
+**Founder & Product Designer · Early-stage prototype**
 
-An HSE and Occupational Health Management Platform designed to help organizations manage safety, health, inspections, and preventive processes. I lead the product concept, workflows, and feature design, translating practical HSE needs into digital solutions.
+An HSE and Occupational Health management product concept for small and medium-sized workplaces. I lead the product vision, requirements, workflows, and feature design. AVIDplus is currently an early-stage prototype; substantial development and validation remain before it can be considered production-ready.
 
-### AI-Assisted Applications
-Designed and developed four additional digital applications with the support of AI development tools, including English-learning and HSE-focused applications.
+### [Taski — IELTS Writing Trainer](https://github.com/alireza-golestaneh/portfolio/tree/main/projects/taski)
+**AI-assisted digital learning application · Android**
+
+A guided learning application for IELTS Writing Task 1 and Task 2, featuring chart and essay practice, vocabulary, grammar activities, and progress review.
+
+[View version 1.1.5 pre-release](https://github.com/alireza-golestaneh/portfolio/releases/tag/taski-v1.1.5)
+
+### [Danoosh — English Vocabulary Learning](https://github.com/alireza-golestaneh/portfolio/tree/main/projects/danoosh)
+**AI-assisted digital learning application · Android**
+
+An English vocabulary application for Persian-speaking learners, with structured learning levels, pronunciation, dictation, flashcards, spaced repetition, and a personal vocabulary notebook.
+
+[View version 1.8 release](https://github.com/alireza-golestaneh/portfolio/releases/tag/danoosh-v1.8)
+
+I also explore additional HSE and learning-product concepts through AI-assisted development. The projects above are the applications currently documented in my public portfolio.
 
 ## 📚 Research & Publications
 
-Co-author of two review articles indexed in the Islamic World Science Citation Center (ISC), with first-author contributions:
+Co-author of two review articles indexed in the Islamic World Science Citation Center (ISC):
 
 - *The Biotechnology Revolution in Plastic Recycling: A Review of PET-Degrading Enzymes and Future Perspectives.*
 - *The Global Microplastic Life Cycle: An Integrated Review of Global Sources, Health Impacts, and Biotechnological Solutions.*
@@ -37,7 +50,7 @@ Co-author of two review articles indexed in the Islamic World Science Citation C
 
 **B.Sc. in Safety, Health and Environmental Engineering Technology**  
 Applied Science and Technology University, Iran  
-GPA: 19.07 / 20 · Expected Graduation: 2027
+**GPA: 19.7 / 20** · Expected graduation: 2027
 
 **Associate Degree in Technical Safety and Industrial Protection**  
 Applied Science and Technology University, Iran  
@@ -63,10 +76,9 @@ Experience supporting industrial workplaces through:
 
 ## 🛠️ Skills & Tools
 
-- HSE Management
-- Occupational Health
-- Risk Assessment
-- Digital Product Design
+- HSE Management and Occupational Health
+- Risk Assessment and Prevention
+- Digital Product Design and Workflow Definition
 - AI-Assisted Product Development
 - Microsoft Word, Excel, and PowerPoint
 
@@ -79,10 +91,11 @@ Experience supporting industrial workplaces through:
 
 ## 📫 Connect with Me
 
-- **Email:** [Golestaneh.academic@gmail.com](mailto:Golestaneh.academic@gmail.com)
+- **Academic email:** [Golestaneh.academic@gmail.com](mailto:Golestaneh.academic@gmail.com)
 - **LinkedIn:** [Alireza Golestaneh](https://www.linkedin.com/in/alireza-golestaneh-a83674457/)
-- **Website:** [AVIDplus](https://avidplus.ir)
+- **AVIDplus:** [avidplus.ir](https://avidplus.ir)
+- **Project portfolio:** [GitHub Portfolio](https://github.com/alireza-golestaneh/portfolio)
 
 ---
 
-*Interested in the intersection of occupational health, artificial intelligence, and practical digital innovation.*
+*Exploring the intersection of occupational health, artificial intelligence, and practical digital innovation.*
